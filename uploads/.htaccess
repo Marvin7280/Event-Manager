@@ -1,0 +1,7 @@
+# Never list the folder's contents
+Options -Indexes
+
+# Never run or serve script files from here
+<FilesMatch "\.(?i:php|phtml|phar|php[0-9])$">
+    Require all denied
+</FilesMatch>
