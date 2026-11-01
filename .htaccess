@@ -1,7 +1,0 @@
-# Never list a folder's contents
-Options -Indexes
-
-# Never serve database dumps, notes, logs or backups
-<FilesMatch "\.(sql|md|log|ini|bak)$">
-    Require all denied
-</FilesMatch>
